@@ -1545,7 +1545,7 @@
 - [microsoft/DiskANN](https://github.com/microsoft/DiskANN) - A vector indexing library to bring fast, fresh and filtered search to your database
 - [xai-org/grok-1](https://github.com/xai-org/grok-1) - Grok open release
 - [vertis/obsidian-image-layouts](https://github.com/vertis/obsidian-image-layouts) - 
-- [jorgebucaran/autopair.fish](https://github.com/jorgebucaran/autopair.fish) - Auto-complete matching pairs in the Fish command line
+- [jorgebucaran/autopair.fish](https://github.com/jorgebucaran/autopair.fish) - Close brackets and quotes as you type in the Fish command line│
 - [martignoni/hugo-cloak-email](https://github.com/martignoni/hugo-cloak-email) - A Hugo theme component to cloak email adresses
 - [shen-yu/hugo-chart](https://github.com/shen-yu/hugo-chart) - a Chart.js component for Hugo. :chart_with_upwards_trend:
 - [joksas/hugo-simplecite](https://github.com/joksas/hugo-simplecite) - Citations in Hugo websites.
